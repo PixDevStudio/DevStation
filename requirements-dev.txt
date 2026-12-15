@@ -1,0 +1,16 @@
+# ==========================================
+# DevStation - Development Dependencies
+# ==========================================
+
+# Application Dependencies
+-r requirements.txt
+
+# Code Quality and Formatting
+ruff==0.17.7
+
+# Automated Testing
+pytest==9.2.0
+pytest-qt==4.5.0
+
+# Application Packaging
+pyinstaller==6.22.3
