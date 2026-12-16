@@ -2,6 +2,7 @@
 
 import logging
 import sys
+from string import Template
 
 from PySide6.QtWidgets import QApplication, QMessageBox
 
@@ -11,6 +12,7 @@ from src.core.config import (
     APP_VERSION,
 )
 from src.core.paths import MAIN_STYLESHEET
+from src.styles.colors import DESIGN_TOKENS
 from src.windows.main_window import MainWindow
 
 logger = logging.getLogger(__name__)
@@ -27,7 +29,7 @@ def load_stylesheet(app: QApplication) -> None:
         return
 
     stylesheet = MAIN_STYLESHEET.read_text(encoding="utf-8")
-
+    stylesheet = Template(stylesheet).substitute(DESIGN_TOKENS)
     app.setStyleSheet(stylesheet)
 
 

@@ -8,57 +8,351 @@
 /* ==========================================================
    1. GLOBAL
    ========================================================== */
+   QWidget {
+      font-family: "Inter", "Segoe UI", "Sans-Serif";
+      font-size: 14px;
+      color: $text;
+      selection-background-color: $primary;
+      selection-color: $background;
+   }
 
+   QLabel {
+      background-color: transparent;
+      border: none;
+      color: $text;
+   }
+   QWidget:disabled {
+      color: $disabled;
+   }
 
 /* ==========================================================
    2. MAIN WINDOW
    ========================================================== */
-
+   QMainWindow {
+      background-color: $background;
+      color: $text;
+   }
+   QWidget#centralwidget {
+      background-color: $background;
+      border: none;
+   }
+   QFrame#frame_content {
+      background-color: $background;
+      border: none;
+   }
 
 /* ==========================================================
    3. SIDEBAR
    ========================================================== */
+   QFrame#frame_sidebar {
+      background-color: $surface;
+      border: none;
+      border-right: $border_default;
+   }
 
+   QLabel#lbl_monitoring,
+   QLabel#lbl_environment,
+   QLabel#lbl_workspace {
+      color: $color_text_muted;
+      font-size: $font_size_xs;
+      font-weight: $font_weight_bold;
+      padding-left: 12px;
+      padding-top: 14px;
+      padding-bottom: 6px;
+      background-color: transparent;
+   }
 
 /* ==========================================================
    4. BRAND
    ========================================================== */
-
+   QFrame#frame_brand {
+      background-color: transparent;
+      border: none;
+   }
+   QLabel#lbl_logo {
+      background-color: transparent;
+      border: none;
+      padding: 0;
+   }
+   QLabel#lbl_app_name {
+      color: $text;
+      font-size: $font_size_xl;
+      font-weight: $font_weight_bold;
+      background-color: transparent;
+      border: none;
+   }
 
 /* ==========================================================
    5. NAVIGATION
    ========================================================== */
 
+   QFrame#frame_sidebar QPushButton {
+      background-color: transparent;
+      color: $color_text_secondary;
+      border: $border_transparent;
+      border-radius: $radius_md;
+      padding-left: $spacing_14;
+      padding-right: $spacing_14;
+      text-align: left;
+      font-size: $font_size_md;
+      font-weight: $font_weight_normal;
+   }
 
+   QFrame#frame_sidebar QPushButton:hover {
+      background-color: $color_surface_raised;
+      color: $text;
+   }
+
+   QFrame#frame_sidebar QPushButton:checked {
+      background-color: $color_accent_surface;
+      color: $primary;
+      font-weight: $font_weight_bold;
+   }
+
+   QFrame#frame_sidebar QPushButton:checked:hover {
+      background-color: $color_accent_surface_hover;
+      color: $color_accent_hover;
+   }
+
+   QFrame#frame_sidebar QPushButton:pressed,
+   QFrame#frame_sidebar QPushButton:checked:pressed {
+      background-color: $color_accent_surface;
+      color: $color_accent_pressed;
+   }
+
+   QFrame#frame_sidebar QPushButton:focus {
+      border: $border_focus;
+   }
+
+   QFrame#frame_sidebar QPushButton:disabled {
+      background-color: transparent;
+      color: $disabled;
+   }
 /* ==========================================================
    6. HEADER
    ========================================================== */
+   QFrame#frame_header {
+      background-color: $surface;
+      border: none;
+      border-bottom: $border_default;
+}
 
 
 /* ==========================================================
    7. GLOBAL SEARCH
    ========================================================== */
 
+QLineEdit#input_global_search {
+    background-color: $color_surface_raised;
+    color: $text;
+    border: $border_default;
+    border-radius: $radius_md;
+    padding-left: $spacing_14;
+    padding-right: $spacing_14;
+    font-size: $font_size_md;
+    selection-background-color: $primary;
+    selection-color: $background;
+}
+
+QLineEdit#input_global_search:hover {
+    border: $border_hover;
+}
+
+QLineEdit#input_global_search:focus {
+    border: $border_focus;
+    background-color: $color_surface_raised;
+}
 
 /* ==========================================================
    8. STATUS INDICATORS
    ========================================================== */
 
+QFrame#frame_header QLabel {
+    background-color: transparent;
+    color: $color_text_secondary;
+    font-size: $font_size_base;
+    font-weight: $font_weight_normal;
+    padding-left: $spacing_6;
+    padding-right: $spacing_6;
+    border: $border_none;
+}
+
+QFrame#frame_header QLabel[status="connected"] {
+    color: $primary;
+}
+
+QFrame#frame_header QLabel[status="pending"] {
+    color: $color_warning;
+}
+
+QFrame#frame_header QLabel[status="disconnected"] {
+    color: $color_danger;
+}
+
+QFrame#frame_header QLabel[status="unknown"] {
+    color: $color_text_secondary;
+}
 
 /* ==========================================================
    9. PAGE CONTENT
    ========================================================== */
 
+QStackedWidget#stack_pages {
+    background-color: $background;
+    border: $border_none;
+}
+
+QLabel[role="page-title"] {
+    color: $text;
+    font-size: $font_size_4xl;
+    font-weight: $font_weight_bold;
+    background-color: transparent;
+    border: $border_none;
+    padding: $spacing_0;
+}
 
 /* ==========================================================
    10. STATUS BAR
    ========================================================== */
 
+QStatusBar#status_main {
+    background-color: $surface;
+    border-top: $border_default;
+    color: $color_text_secondary;
+    font-size: $font_size_sm;
+    padding-left: $spacing_12;
+    padding-right: $spacing_12;
+    min-height: 28px;
+}
+
+QStatusBar::item {
+    border: $border_none;
+}
+
+QLabel#lbl_current_page {
+    color: $color_text_secondary;
+    font-size: $font_size_sm;
+    background-color: transparent;
+    border: $border_none;
+}
+
+QLabel#lbl_version {
+    color: $color_text_muted;
+    font-size: $font_size_sm;
+    background-color: transparent;
+    border: $border_none;
+}
 
 /* ==========================================================
    11. BUTTONS
    ========================================================== */
 
+/* Shared properties */
+
+QPushButton[variant="primary"],
+QPushButton[variant="secondary"],
+QPushButton[variant="danger"],
+QPushButton[variant="ghost"] {
+    border: $border_transparent;
+    border-radius: $radius_md;
+    padding: $spacing_9 $spacing_16;
+    font-size: $font_size_md;
+    font-weight: $font_weight_bold;
+}
+
+
+/* Primary */
+
+QPushButton[variant="primary"] {
+    background-color: $primary;
+    color: $background;
+}
+
+QPushButton[variant="primary"]:hover {
+    background-color: $color_accent_hover;
+}
+
+QPushButton[variant="primary"]:pressed {
+    background-color: $color_accent_pressed;
+}
+
+
+/* Secondary */
+
+QPushButton[variant="secondary"] {
+    background-color: $color_surface_raised;
+    color: $text;
+    border: $border_default;
+}
+
+QPushButton[variant="secondary"]:hover {
+    background-color: $color_surface_hover;
+    border: $border_hover;
+}
+
+QPushButton[variant="secondary"]:pressed {
+    background-color: $surface;
+}
+
+
+/* Danger */
+
+QPushButton[variant="danger"] {
+    background-color: $color_danger_surface;
+    color: $color_danger;
+    border: $border_danger;
+}
+
+QPushButton[variant="danger"]:hover {
+    background-color: $color_danger_border;
+}
+
+QPushButton[variant="danger"]:pressed {
+    background-color: $color_danger;
+    color: $background;
+}
+
+
+/* Ghost */
+
+QPushButton[variant="ghost"] {
+    background-color: transparent;
+    color: $color_text_secondary;
+}
+
+QPushButton[variant="ghost"]:hover {
+    background-color: $color_surface_raised;
+    color: $text;
+}
+
+QPushButton[variant="ghost"]:pressed {
+    background-color: $color_surface_hover;
+}
+
+
+/* Focus */
+
+QPushButton[variant="secondary"]:focus,
+QPushButton[variant="danger"]:focus,
+QPushButton[variant="ghost"]:focus {
+    border: $border_focus;
+}
+
+QPushButton[variant="primary"]:focus {
+    border: 1px solid $background;
+}
+
+
+/* Disabled */
+
+QPushButton[variant="primary"]:disabled,
+QPushButton[variant="secondary"]:disabled,
+QPushButton[variant="danger"]:disabled,
+QPushButton[variant="ghost"]:disabled {
+    background-color: $color_surface_hover;
+    color: $disabled;
+    border: $border_transparent;
+}
 
 /* ==========================================================
    12. FORMS
@@ -78,3 +372,12 @@
 /* ==========================================================
    15. TOOLTIPS
    ========================================================== */
+
+QToolTip {
+    background-color: $color_surface_raised;
+    color: $text;
+    border: $border_hover;
+    border-radius: $radius_sm;
+    padding: $spacing_6 $spacing_10;
+    font-size: $font_size_sm;
+}
