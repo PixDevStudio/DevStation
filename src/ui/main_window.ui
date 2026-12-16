@@ -34,13 +34,13 @@
       </property>
       <property name="minimumSize">
        <size>
-        <width>218</width>
+        <width>240</width>
         <height>0</height>
        </size>
       </property>
       <property name="maximumSize">
        <size>
-        <width>218</width>
+        <width>240</width>
         <height>16777215</height>
        </size>
       </property>
@@ -52,16 +52,16 @@
       </property>
       <layout class="QVBoxLayout" name="verticalLayout">
        <property name="spacing">
-        <number>4</number>
+        <number>6</number>
        </property>
        <property name="leftMargin">
-        <number>14</number>
+        <number>16</number>
        </property>
        <property name="topMargin">
         <number>16</number>
        </property>
        <property name="rightMargin">
-        <number>14</number>
+        <number>16</number>
        </property>
        <property name="bottomMargin">
         <number>16</number>
@@ -525,7 +525,7 @@
          <property name="sizeHint" stdset="0">
           <size>
            <width>20</width>
-           <height>139</height>
+           <height>113</height>
           </size>
          </property>
         </spacer>
