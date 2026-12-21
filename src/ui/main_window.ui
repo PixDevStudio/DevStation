@@ -700,6 +700,9 @@
             <property name="alignment">
              <set>Qt::AlignmentFlag::AlignCenter</set>
             </property>
+            <property name="status" stdset="0">
+             <string>unknow</string>
+            </property>
            </widget>
           </item>
           <item>
@@ -722,6 +725,9 @@
             <property name="alignment">
              <set>Qt::AlignmentFlag::AlignCenter</set>
             </property>
+            <property name="status" stdset="0">
+             <string>unknow</string>
+            </property>
            </widget>
           </item>
           <item>
@@ -743,6 +749,9 @@
             </property>
             <property name="alignment">
              <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+            <property name="status" stdset="0">
+             <string>unknow</string>
             </property>
            </widget>
           </item>
@@ -790,6 +799,9 @@
              </property>
              <property name="text">
               <string>Dashboard</string>
+             </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
              </property>
             </widget>
            </item>
@@ -842,6 +854,9 @@
              <property name="text">
               <string>Local Ports</string>
              </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
+             </property>
             </widget>
            </item>
            <item>
@@ -892,6 +907,9 @@
              </property>
              <property name="text">
               <string>Port Details</string>
+             </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
              </property>
             </widget>
            </item>
@@ -944,6 +962,9 @@
              <property name="text">
               <string>Processes</string>
              </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
+             </property>
             </widget>
            </item>
            <item>
@@ -994,6 +1015,9 @@
              </property>
              <property name="text">
               <string>Services</string>
+             </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
              </property>
             </widget>
            </item>
@@ -1046,6 +1070,9 @@
              <property name="text">
               <string>Docker</string>
              </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
+             </property>
             </widget>
            </item>
            <item>
@@ -1096,6 +1123,9 @@
              </property>
              <property name="text">
               <string>Projects</string>
+             </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
              </property>
             </widget>
            </item>
@@ -1148,6 +1178,9 @@
              <property name="text">
               <string>Scripts</string>
              </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
+             </property>
             </widget>
            </item>
            <item>
@@ -1199,6 +1232,9 @@
              <property name="text">
               <string>Logs</string>
              </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
+             </property>
             </widget>
            </item>
            <item>
@@ -1249,6 +1285,9 @@
              </property>
              <property name="text">
               <string>Settings</string>
+             </property>
+             <property name="role" stdset="0">
+              <string>page-title</string>
              </property>
             </widget>
            </item>

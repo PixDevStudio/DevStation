@@ -36,6 +36,7 @@ BORDERS = {
     "border_default": f"1px solid {COLORS['border']}",
     "border_hover": f"1px solid {COLORS['color_border_hover']}",
     "border_focus": f"1px solid {COLORS['primary']}",
+    "border_focus_inverse": f"1px solid {COLORS['background']}",
     "border_danger": f"1px solid {COLORS['color_danger_border']}",
     "border_transparent": "1px solid transparent",
     "border_none": "none",
@@ -99,7 +100,7 @@ SPACING = {
 }
 
 FONT_FAMILY = {
-    "font_family_primary": '"Inter", "Segoe UI"',
+    "font_family_primary": '"Inter", "Segoe UI", "Sans-Serif"',
     "font_family_mono": '"JetBrains Mono", "Consolas"',
 }
 
